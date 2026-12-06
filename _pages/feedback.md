@@ -124,6 +124,7 @@ Unit 1 consists of a lot of idea generation, prewriting, and initial articulatio
 6. Avoid using general language in your transition sentences as well as in paragraphs meant to introduce or conclude a section. For instance phrases like "scholars say" or "studies show" undermine the close-reading and analytical work you've been doing in your secondary and primary research.
 7. In both the Literature Review and the Discussion sections, direct quotations signal to the reader that there is something significant about the language being used. Every time you directly quote from your vlogs, you must interpret the word choices and use that to explain why the quoted excerpt connects to the relevant code/theme.
 8. Use Purdue OWL's APA or MLA guide (depending on what you're using) to format your Works Cited and your in-text citations. Make sure to avoid common pitfalls with in-text citations, like calling authors by their first name or forgetting to include years or page numbers (depending on the citation style you're using).
+9. At this point, your paper should effectively simulate disciplinary authority; remove signal phrases that "sound" like a college assignment.
 
 
 ## Requirements for Feedback Coffee Chats
