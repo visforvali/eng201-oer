@@ -102,7 +102,7 @@ Unit 1 consists of a lot of idea generation, prewriting, and initial articulatio
 4. Avoid quoting or applying other authors' supporting evidence, quotes from sources they quote, or the specifics of their case studies. Focus instead on using their arguments and ideas.
 5. Begin enacting correct in-text citation, like using author's last names instead of full titles or "Article #."
 
-## Unit 3 (Drafts 5 + Final Draft) General Feedback
+## Unit 3 (Draft 5 + Final Draft) General Feedback
 
 ### HOCs
 
