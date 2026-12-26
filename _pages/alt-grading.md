@@ -40,6 +40,7 @@ In full transparency, a B+ is the highest grade I'm "allowed" to guarantee. You 
 - Welcome critique without hostility and make demonstrable attempts to implement feedback from the General Feedback Sheet as intended
 - Regularly revisit and revise all sections of the qualitative research project as we progress through the semester (instead of focusing only on the current unit)
 - Use 6 peer-reviewed articles as recommended instead of 3 peer-reviewed and 3 popular articles for their literature reviews
+- Use recorded lectures by practioners who also conduct and present research in your discipline
 - And so on!
 
 # Participation 🙋
