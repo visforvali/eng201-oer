@@ -136,6 +136,6 @@ Remember, your interview questions should be formal and structured, using an int
 
 # recorded lecture Analysis (If You Couldn't Get 3 Interviews)
 
-If you needed to substitute 1 prerecorded recorded lectures for an interview you weren't able to secure, make sure that the recorded lectures you choose to analyze is as close to the interview you would have conducted as possible. 
+If you needed to substitute 1 recorded lectures for an interview you weren't able to secure, make sure that the recorded lectures you choose to analyze is as close to the interview you would have conducted as possible. 
 
 Search for sources where the speaker seems to answer the questions you're posing to your interviewees, and aim for videos that are roughly as long as the duration of the interviews we've been conducting.
