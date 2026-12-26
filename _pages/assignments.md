@@ -91,7 +91,7 @@ The sections you'll use to organize your paper, and the drafts/units in which yo
 
 - Drafts 1-2 - Research Introduction (Unit 1)
 - Drafts 3-4 - Revised Research Introduction + Literature Review (Unit 2)
-- Draft 5 - Revised Research Introduction and Revised Literature Review + Discussion (i.e. your primary research data from vlog analysis) and Conclusion (Unit 3),
+- Draft 5 - Revised Research Introduction and Revised Literature Review + Discussion (i.e. your primary research data from recorded lecture analysis) and Conclusion (Unit 3),
 - Draft 6 (Final Draft) - Revised Research Introduction, Revised Literature Review, and Revised Discussion and Conclusion + Works Cited
 
 **As you draft, you'll add each section to the same document. The final draft will include each of these sections, with these subheadings, in the order listed above.**
@@ -124,7 +124,7 @@ The research hypothesis is the hardest, most important part of your paper, so do
 
 Unit 2 has one section, titled *Literature Review.* You'll add this section to your cumulative draft, right after *Research Introduction.* 
 
-The qualitative research project asks you to complete two forms of research: primary (vlog analysis) and secondary (literature review). You'll use library databases and annotated bibliographies to develop your literature review. While completing secondary research, you'll also review and analyze 3 credible vlogs (~15-30 min each). 
+The qualitative research project asks you to complete two forms of research: primary (recorded lecture analysis) and secondary (literature review). You'll use library databases and annotated bibliographies to develop your literature review. While completing secondary research, you'll also review and analyze 3 credible recorded lectures (~15-30 min each). 
 
 Literature reviews require writers to explore the existing scholarship that has been completed relative to their research question/topic. Rather than using the literature as support for an argument (like in the "reports" you might be used to writing), you'll work to summarize and synthesize the research conducted by writers and scholars related to their area of study. 
 
@@ -159,15 +159,15 @@ This is also a good time to begin compiling a rough Works Cited, either in your 
 
 Unit 3 has two sections, titled *Discussion* and *Conclusion.* You'll add this section to your cumulative draft, right after *Literature Review.*
 
-In this section, you'll analyze and synthesize 3 vlogs &mdash; ideally, recorded lectures by established scholars in your discipline about an aspect of your research hypotheses. Using the themes you identified from coding the vlogs you selected, you'll complete your Discussion and Conclusion sections. 
+In this section, you'll analyze and synthesize 3 recorded lectures &mdash; ideally by established scholars in your discipline about an aspect of your research hypotheses. Using the themes you identified from coding the recorded lectures you selected, you'll complete your Discussion and Conclusion sections. 
 
-The Discussion section of the qualitative research project is where you'll identify and analyze the themes you developed from transcribing and coding the vlogs you chose and interpret and describe their significance as they relate to your previous research (the Literature Review). Your goal is to explain new ideas or concepts that took shape from your primary research as related to your secondary research and your research question. 
+The Discussion section of the qualitative research project is where you'll identify and analyze the themes you developed from transcribing and coding the recorded lectures you chose and interpret and describe their significance as they relate to your previous research (the Literature Review). Your goal is to explain new ideas or concepts that took shape from your primary research as related to your secondary research and your research question. 
 
 The Discussion section is at least 5 paragraphs and includes:
 
-- *Paragraph 1*: Name and describe the significance of the most exemplary codes (your themes) from your vlog analysis. Discuss how participant responses related (or didn't relate) to the literature you reviewed and to your research hypothesis.
-- *Paragraphs 2-4*: Offer and do a textual analysis of direct quotes from each of the 3 vlogs as evidence of the themes you identified in Paragraph 1. You should have three voices &mdash; the vlogger, your own voice, and any relevant secondary sources from your literature review. Your job is to first put the sources in dialogue with the vloggers. It usually makes sense to dedicate a paragraph to each vlog and to organize these paragraphs by idea. Within each paragraph, organize your evidence in order of significance to your research hypothesis.
-- *Paragraph 5*: How does your vlog data expand on, complicate, or challenge your research hypothesis? Consider how the vloggers' commentary synthesizes with your secondary research as well. It's OK if the data contradicts your hypothesis and/or literature review; be sure to explain outlier data instead of ignoring it. 
+- *Paragraph 1*: Name and describe the significance of the most exemplary codes (your themes) from your recorded lecture analysis. Discuss how participant responses related (or didn't relate) to the literature you reviewed and to your research hypothesis.
+- *Paragraphs 2-4*: Offer and do a textual analysis of direct quotes from each of the 3 recorded lectures as evidence of the themes you identified in Paragraph 1. You should have three voices &mdash; the speaker, your own voice, and any relevant secondary sources from your literature review. Your job is to first put the sources in dialogue with the speakers. It usually makes sense to dedicate a paragraph to each speaker and to organize these paragraphs by idea. Within each paragraph, organize your evidence in order of significance to your research hypothesis.
+- *Paragraph 5*: How does your primary research data expand on, complicate, or challenge your research hypothesis? Consider how the speakers' commentary synthesizes with your secondary research as well. It's OK if the data contradicts your hypothesis and/or literature review; be sure to explain outlier data instead of ignoring it. 
 
 The Conclusion section is intended to help the reader understand why your research should matter to them after they have finished reading the paper. A conclusion is not merely a summary of the main topics covered or a re-statement of your research problem, but a synthesis of key points and &mdash; if applicable &mdash; where you recommend new areas for future research. This is also a good place to explain any limitations of the study as well.
 
