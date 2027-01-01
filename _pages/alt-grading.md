@@ -24,7 +24,7 @@ For you to earn at least a B+ in this class, you must:
 - Show that you're paying attention to the instructions, the readings, and feedback by thoughtfully making writerly decisions (choice of readings, interpretive approach, craft and style, etc.) in your assignments
 - Regularly participate in text chat every week
 - Proactively try to figure things out on your own before chatting with me, scheduling coffee chats, and by bringing relevant notes, annotated readings, and writing materials to these meetings so we can work on them together
-- Post about what you've learned in your Q&A posts and other low-stakes writing each week: from the readings, from discussions and practice exercises, from feedback, and/or from your peers' posts (and try to participate even when you aren't sure you're right!)
+- Post about what you've learned in your low-stakes writing each week: from the readings, from discussions and practice exercises, from feedback, and/or from your peers' posts (and try to participate even when you aren't sure you're right!)
 - Be open to critique and accountable for the work you did (or didn't do)
 
 You can always check in with me if you're unsure of how you're doing!
@@ -51,9 +51,9 @@ In full transparency, a B+ is the highest grade I'm "allowed" to guarantee. You 
 
 You're expected to regularly, substantively participate in text chat each week, through thoughtful, informal contributions that reflect what you're learning; organically reacting/replying to classmates; and doing classwork in a relatively timely fashion. 
 
-A substantive contribution means a contribution related to course content: e.g., targeted question posts about the weekly readings and/or practice exercises; specific, thoughtful answer posts responding to a peer's question; engaging in peer review by answering the guiding questions in specific, concrete ways; etc. Other forms of substantive participation also include coffee chats with me, and I tally your visits to Writing Support Services as well. 
+A substantive contribution means a contribution related to course content: e.g., targeted takeaway posts about the weekly readings and/or practice exercises; engaging in peer review by answering the guiding questions in specific, concrete ways; etc. Other forms of substantive participation also include coffee chats with me, and I tally your visits to Writing Support Services as well. 
 
-By contrast, non-substantive participation includes contributions like simple "yes/no" responses to a question; questions about the logistics of the course; general, vague question posts that don't reflect the course content for the week; question posts that are about personal aspects of the writing process that are unlikely to further your understanding of WID or qualitative research writing; etc.
+By contrast, non-substantive participation includes not submitting takeaway posts; takeaway posts that are simplistic, focused on the logistics of the course, don't reflect the course content for the week, and/or are about personal aspects of the writing process that are unlikely to further your understanding of WID or qualitative research writing; etc.
 
 Participation takes a lot of forms! While these are all measurable, valid forms of participation, you're expected to participate in different ways throughout the semester:
 
@@ -83,7 +83,7 @@ You'll produce both high-stakes (major, graded) and low-stakes (minor, ungraded)
 
 Low-stakes writing work, i.e. weekly #🙋classroom posts or #team activities on Discord, will ask you to organize your thoughts about the course material and your research hypothesis and practice using the writing conventions of your discipline to articulate your thoughts. Low-stakes writing assignments are designed to be repurposed in your qualitative research project, but in a substantively revised and expanded form. Please note that you can't reuse the same pieces of writing across multiple assignments (unless the assignment asks you to scaffold or cumulatively build on them).
 
-Weekly question posts should be posted to #🙋classroom by 11:59PM on Tuesdays; weekly answer posts should be posted to #🙋classroom by 11:59PM on Fridays. I will react with emojis to indicate that I've reviewed your work and reply with my own answers to your questions by the end of the weekend.
+Weekly takeaway posts should be posted to #🙋classroom by 11:59PM on Fridays; reactions to peers' posts should be completed by 11:59PM on Saturdays. I will react with emojis to indicate that I've reviewed your work and reply with my own answers to your questions by the end of the weekend.
 
 Most low-stakes writing deadlines are listed on the [Calendar](https://visforvali.github.io/eng201-oer/){:target="_blank"}, but you should always double-check each weekly module for any additional writing due that week.
 

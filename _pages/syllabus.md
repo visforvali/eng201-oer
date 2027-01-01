@@ -14,7 +14,7 @@ layout: post
 
 ENG 201: Writing in the Disciplines serves as the final course in Pace University's core writing sequence. If you took ENG 110, you developed critical reading and writing skills and explored your writerly identities; in ENG 120, you developed analytical skills and considered how writerly identities are shaped through participation in discourse communities. As a writing in the disciplines (WID) course, ENG 201 builds on these skills with attention to discipline-specific expectations around research writing.
 
-In ENG 201, you'll do qualitative research on contemporary scholarly conversations taking place in your academic or professional fields, i.e. your major or intended career. You'll identify a specific discourse concerning a recent/ongoing problem or tension that scholars in/of your field are trying to figure out &mdash; a problem or tension that repeatedly surfaces in contemporary conversations. You'll be assigned both low-stakes (informal) and high-stakes (formal) writing. Low-stakes writing assignments &mdash; like weekly Q&A posts, process reflections, and peer workshops &mdash; are designed to help you work through ideas, texts, and the process of doing research, while high-stakes writing assignments &mdash; the cumulatively building drafts of your qualitative research project (QRP) &mdash; evolve through those low-stakes assignments, peer collaboration, and revision.
+In ENG 201, you'll do qualitative research on contemporary scholarly conversations taking place in your academic or professional fields, i.e. your major or intended career. You'll identify a specific discourse concerning a recent/ongoing problem or tension that scholars in/of your field are trying to figure out &mdash; a problem or tension that repeatedly surfaces in contemporary conversations. You'll be assigned both low-stakes (informal) and high-stakes (formal) writing. Low-stakes writing assignments &mdash; like weekly low-stakes posts, process reflections, and peer workshops &mdash; are designed to help you work through ideas, texts, and the process of doing research, while high-stakes writing assignments &mdash; the cumulatively building drafts of your qualitative research project (QRP) &mdash; evolve through those low-stakes assignments, peer collaboration, and revision.
 
 The qualitative research project positions you as a researcher engaging in contemporary, ongoing conversations in your field. Through developing your understanding of disciplinary genres and the craft of scholarly writing, you'll come to better understand the communicative expectations associated with your field. 
 
@@ -40,7 +40,7 @@ PDFs of a few published texts and the literature review tutorial are also x-post
 
 We'll use these 2 platforms (with occasional use of Classes) this semester:
 
-- **Discord**: Platform for async weekly Q&A discussions, low-stakes writing assignments, workshops.
+- **Discord**: Platform for async weekly low-stakes discussions, low-stakes writing assignments, workshops.
 - **ENG 201 OER Website**: This website, which serves as the OER (open educational resource) textbook for our course.
 
 > ##### Important!
@@ -79,7 +79,7 @@ To request an official accommodation for a qualifying disability, you must self-
 ## ENG 201: Attendance = Participation 🙋
 
 > ##### Attention!
-> In this class, attendance doesn't mean passively existing in our server &mdash; it's equivalent to participation, and participation is a significant part of your course grade. You have to actively participate in #🙋classroom by posting your weekly Q&As, asking substantive questions in #🙋classroom or #team about course content when you're confused, and participating in peer review to be counted as attending and participating. I tally your Q&A posts, peer review posts, and other substantive contributions each week. To earn at least a B+ under the [alt-grading policy](https://visforvali.github.io/eng201-oer/pages/alt-grading/){:target="_blank"}, aim for *at least* the minimum required posts (2 weekly low-stakes posts plus any other assignments outlined in the weekly module).
+> In this class, attendance doesn't mean passively existing in our server &mdash; it's equivalent to participation, and participation is a significant part of your course grade. You have to actively participate in #🙋classroom by posting your weekly posts, asking substantive questions in #🙋classroom or #team about course content when you're confused, and participating in peer review to be counted as attending and participating. I tally your low-stakes posts, peer review posts, and other substantive contributions each week. To earn at least a B+ under the [alt-grading policy](https://visforvali.github.io/eng201-oer/pages/alt-grading/){:target="_blank"}, aim for *at least* the minimum required posts (2 weekly low-stakes posts plus any other assignments outlined in the weekly module).
 {: .block-danger }
 
 > ##### Note

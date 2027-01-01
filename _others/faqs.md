@@ -33,15 +33,15 @@ If there are no available timeslots on a given day, it means I'm fully booked an
 
 **If you're in an async section, please be aware that I can't require sync one-on-one meetings and therefore have limited availability outside of these hours.** You must contact me **at least 1 week in advance** to schedule a chat outside of my standard coffee chat times. I'm never able to accommodate last-minute requests.
 
-# How do you respond to #🙋classroom Q&A posts throughout the week?
+# How do you respond to low-stakes #🙋classroom posts throughout the week?
 
-I usually start reading your question posts on Tuesdays so I can plan my responses. From Thursday to Saturday &mdash; typically by the end of the weekend at the latest &mdash; I post responses to your questions and mention (@) you so you receive a notification. To demonstrate how your questions inform each other, overlap, or are more similar than they might appear at first, I consolidate similar questions in my replies as much as possible. However, you can probably find answers to your specific questions in my responses to other students, or in any general comments I contribute to our weekly discussions, and you can also get answers from your classmates' responses!
+I usually start reading your posts on Fridays so I can plan my responses. From Saturday to Sunday &mdash; typically by the Monday at the latest &mdash; I post my general thoughts about your takeaways and how you ranked your peers' posts based on the ones you react to, and mention @everyone you so you receive a notification. To demonstrate how your takeaways inform each other, overlap, or are more similar than they might appear at first, I consolidate similar questions in my replies as much as possible. 
 
-I'm unlikely to interact with questions posted after the Tuesday 11:59PM deadline for question posts, but posts submitted within the grace period are accepted for credit.
+Low-stakes writing submitted within the grace period are accepted for credit.
 
-# Do I need to finish the module to post my Q&As?
+# Do I need to finish the module to post my takeaways?
 
-You should begin the module before Tuesday &mdash; over the weekend if possible &mdash; and post a question based on what you *did* manage to complete by Tuesday.
+You should begin the module before Tuesday &mdash; over the weekend if possible &mdash; and plan to complete the module by Friday so you can post your takeaways by the deadline. 
 
 # How often should I check Discord?
 
@@ -49,7 +49,7 @@ Because Discord is the platform where we participate, and where I'll post replie
 
 As the tutorial recommends, and especially if you lead a busy life and are frequently on-the-go, it might be a good idea to download the app to your computer and mobile phone (I personally find that it's easy to quickly check things on my phone). To avoid being constantly bombarded by alerts, you can adjust Discord's notifications to your preference by following the instructions in the [🎮Discord Quickstart Guide](https://visforvali.github.io/eng201-oer/others/discord/){:target="_blank"}. 
 
-At minimum, you should be logging in by Tuesdays and Fridays since your Q&A posts are due on those days. 
+At minimum, you should check on Sun, Tue, and Fri, to make sure you're not missing anything and to make sure you can submit low-stakes posts on time. 
 
 # How are access needs addressed in the course?
 
@@ -74,7 +74,7 @@ I've already identified all of you based on either your Discord account names an
 
 This is an asynchronous course, which means the burden is even more on you to make sure you're succeeding in the class. Here are some ways to do this:
 
-- At the end of each week, assess your understanding of course content against your peers' Q&A posts and my replies in #🙋classroom.
+- At the end of each week, assess your understanding of course content against your peers' low-stakes posts and my replies in #🙋classroom.
 - Make sure that I've emoji reacted (i.e., tallied) to your low-stakes writing assignments each week.
 - Ask questions in #🙋classroom whenever you're confused, even if you're revisiting something from earlier in the semester &dash; i.e., don't feel like you "missed the moment" to ask your question.
 - Book sync coffee chats with me (where able) and/or DM me if you're struggling with an assigned reading or a writing prompt and would benefit from one-on-one guidance.
@@ -92,11 +92,11 @@ The course is holistically graded and doesn't use traditional letter grades unti
 
 At the end of each unit of drafting, you'll have a sense of what your final course grade might be from feedback you receive and coffee chats and other communications with me. You can also schedule a quick sync coffee chat with me if you'd like to discuss your class standing (be advised for FERPA reasons, I only do this in sync voice chat, but a 5- or 10-min chat should be long enough).
 
-I have been using alt-grading systems for over a decade. Holistic, lenient grading rewards error and experimentation whereas traditional letter or numeric grading systems punish. In this way, alt-grading is a fairer metric of learning for students. By the end of the semester, I tally the number of substantive Q&A posts you submitted, the number of drafts you satisfactorily completed, and the number of substantive contributions you made to peer review and other class activities, along with any coffee chats we had and any Writing Support Services tutoring sessions you attended. I use those numbers to calculate your final weighted course grade (the percentage breakdown is in the [📋Syllabus](https://visforvali.github.io/eng201-oer/pages/syllabus/){:target="_blank"}).
+I have been using alt-grading systems for over a decade. Holistic, lenient grading rewards error and experimentation whereas traditional letter or numeric grading systems punish. In this way, alt-grading is a fairer metric of learning for students. By the end of the semester, I tally the number of substantive low-stakes posts you submitted, the number of drafts you satisfactorily completed, and the number of substantive contributions you made to peer review and other class activities, along with any coffee chats we had and any Writing Support Services tutoring sessions you attended. I use those numbers to calculate your final weighted course grade (the percentage breakdown is in the [📋Syllabus](https://visforvali.github.io/eng201-oer/pages/syllabus/){:target="_blank"}).
 
 I can't abandon grading completely since this is a university course. But if it helps to know, usually the only complaints I get are from students who don't pay attention to the alt-grading policy, don't participate, don't submit work that attends to the assignment criteria, or don't submit work at all &mdash; then demand a B+ for "effort" (which the policy explicitly states I can't measure). By contrast, students who read and respect the alt-grading policy, consistently submit work that strives to satisfy assignment guidelines, and participate robustly in voice and text chat usually leave my classes with B+, A-, or A grades.
 
-In full transparency, a B+ is the highest grade I'm "allowed" to guarantee. You can think of a B+ as being equivalent to doing the bare minimum for the course. Students who leave with A-range grades tend to be those that find time for sync coffee chats (even brief, voice-only, on-the-go feedback chats); whose question and answer posts each week demonstrate close engagement with the course content and all the resources provided for the week; who are open to critique and make demonstrable attempts to use the General Feedback Sheet as intended and implement feedback; who regularly revisit and revise all sections of the qualitative research project as we progress through the semester (not just the unit we're currently working on); and so on.
+In full transparency, a B+ is the highest grade I'm "allowed" to guarantee. You can think of a B+ as being equivalent to doing the bare minimum for the course. Students who leave with A-range grades tend to be those that find time for sync coffee chats (even brief, voice-only, on-the-go feedback chats); whose takeaways each week demonstrate close engagement with the course content and all the resources provided for the week; who are open to critique and make demonstrable attempts to use the General Feedback Sheet as intended and implement feedback; who regularly revisit and revise all sections of the qualitative research project as we progress through the semester (not just the unit we're currently working on); and so on.
 
 # Can I email you a revised draft between "officially" submitted drafts for feedback?
 

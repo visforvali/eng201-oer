@@ -7,46 +7,39 @@ layout: post
 ---
 
 > ##### Note
-> Due dates for all low-stakes posts and essay drafts are listed in the Calendar. **Post your low-stakes Q&A posts directly in #🙋classroom (and feel free to emoji react your peers' posts!). I recommend drafting in a word processor or Google Docs, so you have a locally saved copy for your own ease of reference and in case you have technical difficulties with Discord.**
+> Due dates for all low-stakes posts and essay drafts are listed in the Calendar. **Post your low-stakes posts directly in #🙋classroom (and feel free to emoji react your peers' posts!). I recommend drafting in a word processor or Google Docs, so you have a locally saved copy for your own ease of reference and in case you have technical difficulties with Discord.**
 {: .block-tip}
 
 # Low-Stakes Writing 🏖️
 
-The low-stakes weekly Q&A writing assignments in this class are designed to put you in the driver's seat. Instead of me asking you a narrow question that might feel "leading" or like it's "testing" your understanding or knowledge, this framework anchors you in course content by asking you to ask &mdash; and attempt to answer &mdash; a question. This will help you develop your understanding of the course material out of the things that naturally excite, inspire, and/or confuse you most, as you encounter them in assigned readings and your own research. 
+The low-stakes weekly writing assignments in this class are designed to put you in the driver's seat. Instead of me telling you what to take from each week's material, which might feel "leading" or like it's "testing" your understanding or knowledge, this framework anchors you in course content by asking you to formulate takeaways anchored in each week's content that you deem most important. This will help you develop your understanding of the course material out of the things that naturally excite, inspire, and/or confuse you most, as you encounter them in assigned readings and your own research. 
 
-You can ask and answer any question you like, but **your question must be informed by the course content in the weekly module, and your answer must be in response to one of your classmates' unanswered questions.** The questions and answers you come up with in these low-stakes posts allow me to meet you at your level and interests in engaging with you and helping you progress in your writing and learning. 
+**Your takeaways must be informed by the course content in the weekly module, and your answer must be in response to one of your classmates' unanswered questions.** The questions and answers you come up with in these low-stakes posts allow me to meet you at your level and interests in engaging with you and helping you progress in your writing and learning. 
 
 These posts won't be perfect &mdash; as a matter of fact, they shouldn't be. I hope for low-stakes posts that are informal, casual, unrehearsed, unpolished, and more concerned with precision of thought than adherence to grammar, mechanics, and academic style. 
 
-## Weekly Question & Answer Posts
+## Weekly Takeaway Posts
 
 > ##### Due Dates
-> Your weekly question post is due to #🙋classroom by 11:59PM every Tues (unless indicated differently on the Calendar). Your weekly answer post is due to #🙋classroom by 11:59PM every Fri (unless indicated differently on the Calendar).
+> Your weekly takeaway post is due to #🙋classroom by 11:59PM every Fri and  your emoji reactions to classmates' posts are due to #🙋classroom by 11:59PM every Sat.
 {: .block-danger}
 
-In your weekly Question post, you'll ask a specific question about:
+In your weekly takeaway post, you'll specifically describe:
 
-- Something you've learned from one of the week's assigned readings about research writing, *or* 
-- Something you'd like help deciphering in a scholarly text you're reading for one of your qualitative research project drafts
+- Something you've learned from one of the week's assigned readings about research writing that feels like the "heart" of the weekly module, *or* 
+- Something that feels important that you can't yet articulate, like part of a a reading you need help deciphering
 
-In your weekly Answer post, you'll attempt to answer:
+You'll also react to at least 2 peers' posts that feel important or illuminating to you. You can use whatever emoji reaction you want for this!
 
-- A question one of your classmates posted that no one else has tried to answer yet
-- In addition to that required post, you can answer questions posed by other classmates, whether or not they have responses, to boost your participation grade 
+I usually post a list of general takeaways or answers to FAQs to #🙋classroom by Sat, to give you time to post your thoughts without my influence. These posts help me ensure that you're keeping up with the course material and also see where your comprehension of the week's course content might need strengthening. 
 
-I usually respond to your question posts with my own answers by Saturday, to give you time to answer each other's without my influence &mdash; your answers also help me see where your comprehension of the week's course content might need strengthening. 
+These low-stakes posts are designed to improve your understanding of qualitative research and writing in the disciplines, thus advancing your qualitative research project for the course.
 
-These low-stakes Q&A posts are designed to improve your understanding of qualitative research and writing in the disciplines, thus advancing your qualitative research project for the course.
-
-**I do not accept revisions or resubmissions of low-stakes Q&A posts that don't meet the assignment parameters**. That said, if you're reviewing all the materials in each module each week, then formulating a question that references the module's content shouldn't be too difficult for you to do.
+**I do not accept revisions or resubmissions of low-stakes posts that don't meet the above guidelines**. That said, if you're reviewing all the materials in each module each week, then formulating a takeaway post that references the module's content shouldn't be too difficult for you to do.
 
 > ##### Due Dates
 > Peer review activities will transpire in your #team channel. The weekly modules outline instructions for peer review and list the questions you must address during peer workshops. Peer review (and other #team) activities should be posted to #team text chat by the deadlines indicated on the [Calendar](https://visforvali.github.io/eng201-oer/){:target="_blank"}. 
 {: .block-warning}
-
-> ##### Tip!
-> If it helps to see examples, here's a [model Question post](/eng201-oer/assets/eng201_model_q_post.png){:target="_blank"} and a [model Answer post](/eng201-oer/assets/eng201_model_a_post.png){:target="_blank"} by the same student.
-{: .block-tip }
 
 ## Process Reflections 🤔
 

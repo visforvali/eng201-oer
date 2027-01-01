@@ -12,7 +12,7 @@ After the first draft in each unit, i.e. Draft 1, Draft 3, and Draft 5, I'll upd
 
 By practicing figuring out &mdash; from a finite set of options &mdash; which numbered revision tasks apply to your draft, you'll get better at recognizing similar issues on your own, making you better able to independently revise your writing across the curriculum. 
 
-Be sure to also review my weekly Q&A responses to you and your classmates in #🙋classroom discussion and #team activities. More information about assessment of high-stakes projects is on the [💯Alt-Grading System](/eng201-oer/pages/alt-grading){:target="_blank"} page. 
+Be sure to also review my weekly posts in #🙋classroom and any feedback threads I post to your #team channels. More information about assessment of high-stakes projects is on the [💯Alt-Grading System](/eng201-oer/pages/alt-grading){:target="_blank"} page. 
 
 ## Be Accountable for the Work You Did or Didn't Do
 
@@ -26,7 +26,7 @@ By now, you're expected to be familiar with the requirements of this course and 
 
 Drafts are scored in this fashion to allow you to experiment with how you implement feedback without fear of penalty.
 
-You might be used to writing courses where you're explicitly told what to do, as though writing and revision are processes that belong to someone else &mdash; processes of making corrections that another person notices and tells you how to fix. In reality, revision has to start and end with you! But since writing is also as an activity of thought that's socially, collaboratively improved, my role as your writing instructor is to provide you with guidance and just enough direction for you to be able to apply your own thinking and figure out what to do with each item on your own after attempting to locate it in your own work on your own. This allows you to think through how to say something &mdash; what research or other work needs to be done in order to say something &mdash; and then decide how you need to put it into action, based on feedback during peer workshops, my responses to your weekly Q&A posts, and any feedback I provide on other low-stakes writing assignments.
+You might be used to writing courses where you're explicitly told what to do, as though writing and revision are processes that belong to someone else &mdash; processes of making corrections that another person notices and tells you how to fix. In reality, revision has to start and end with you! But since writing is also as an activity of thought that's socially, collaboratively improved, my role as your writing instructor is to provide you with guidance and just enough direction for you to be able to apply your own thinking and figure out what to do with each item on your own after attempting to locate it in your own work on your own. This allows you to think through how to say something &mdash; what research or other work needs to be done in order to say something &mdash; and then decide how you need to put it into action, based on feedback during peer workshops, my responses to your weekly low-stakes posts, and any feedback I provide on other low-stakes writing assignments.
 
 ## How to Use This List ✅
 

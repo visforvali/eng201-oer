@@ -131,7 +131,7 @@ Remember, your interview questions should be formal and structured, using an int
 **Make sure to finalize both your structured and unstructured questions before conducting your interviews!**
 
 > ###### Important!
-> To give you additional time to plan, coordinate, and conduct your interviews &mdash; as well as work on your Lit Review revisions &mdash; there are no mandatory Q&A posts due this week. If you do have questions about the process, you are welcome to &mdash; and should! &mdash; post them to #classroom. 
+> To give you additional time to plan, coordinate, and conduct your interviews &mdash; as well as work on your Lit Review revisions &mdash; there are no mandatory low-stakes posts due this week. If you do have questions about the process, you are welcome to &mdash; and should! &mdash; post them to #classroom. 
 {:.block-danger}
 
 # recorded lecture Analysis (If You Couldn't Get 3 Interviews)
